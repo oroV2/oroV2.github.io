@@ -18,6 +18,26 @@ export const certifications = [
     date: 'Jun 2024'
   },
   {
+    name: 'Spring Security 6 Zero to Master along with JWT, OAuth2',
+    issuer: 'Udemy',
+    date: 'Mar 2024'
+  },
+  {
+    name: 'SQL (Advanced)',
+    issuer: 'HackerRank',
+    date: 'Mar 2024'
+  },
+  {
+    name: 'Java (Basic)',
+    issuer: 'HackerRank',
+    date: 'Mar 2024'
+  },
+  {
+    name: 'MongoDB Java Developer Path',
+    issuer: 'MongoDB',
+    date: 'Feb 2024'
+  },
+  {
     name: 'Complete React Developer in 2023 (Redux, Hooks, GraphQL)',
     issuer: 'Udemy',
     date: 'Nov 2023'

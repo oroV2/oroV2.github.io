@@ -290,10 +290,10 @@
                 <span class="tl-summary-label">Responsibilities &amp; achievements</span>
                 <span class="tl-chevron" aria-hidden="true"></span>
               </summary>
-              <ul class="bullets"><li>Designed and developed secure, scalable backend services using Java and Spring Boot microservices, improving application performance by 70% through microservices architecture.</li><li>Led the migration of legacy systems to Spring Boot, improving code efficiency by 30% and reducing maintenance overhead.</li><li>Designed and implemented end-to-end AES encryption (PKCS7 padding) to secure data exchange across Gateway Server, Eureka Server, and multiple microservices.</li><li>Developed and integrated LDAP authentication and multi-level JWT-based authentication and authorization, improving enterprise security compliance by 40%.</li><li>Architected and deployed 7+ microservices using Docker and CI/CD pipelines, collaborating with a cross-functional team of 15+ engineers, QA, and project managers to deliver secure, scalable solutions on schedule.</li></ul>
+              <ul class="bullets"><li>Developed PFMS (CPSMS) bank-integration services for two bank clients: CSB Bank through API integration (OAuth2, WebClient, encrypted payloads) and Equitas Bank through database linkage (Oracle), covering payment request/response, account validation, balances, statements, DSC verification and scheduled file processing.</li><li>Rebuilt IDBI Bank&rsquo;s legacy GeM Pool Account (GPA) servlet application as a Java 8 / Spring Boot 2.7 REST microservice with 10 APIs for the Government e-Marketplace, JWT authentication and hybrid RSA + AES payload encryption over the bank&rsquo;s core-banking Oracle schema.</li><li>Designed and developed secure, scalable backend services using Java and Spring Boot microservices, improving application performance by 70% through microservices architecture.</li><li>Led the migration of legacy systems to Spring Boot, improving code efficiency by 30% and reducing maintenance overhead.</li><li>Designed and implemented end-to-end AES encryption (PKCS7 padding) to secure data exchange across Gateway Server, Eureka Server, and multiple microservices.</li><li>Developed and integrated LDAP authentication and multi-level JWT-based authentication and authorization, improving enterprise security compliance by 40%.</li><li>Architected and deployed 7+ microservices using Docker and CI/CD pipelines, collaborating with a cross-functional team of 15+ engineers, QA, and project managers to deliver secure, scalable solutions on schedule.</li></ul>
             </details>
 
-            <ul class="chips chips--tech" role="list"><li class="chip">Spring Boot</li><li class="chip">Spring Cloud Gateway</li><li class="chip">React.js</li><li class="chip">AES Encryption</li><li class="chip">JWT</li><li class="chip">LDAP</li><li class="chip">Eureka</li><li class="chip">Docker</li><li class="chip">CI/CD</li><li class="chip">SQL / Oracle</li></ul>
+            <ul class="chips chips--tech" role="list"><li class="chip">Spring Boot</li><li class="chip">Spring Cloud Gateway</li><li class="chip">Spring WebFlux</li><li class="chip">React.js</li><li class="chip">AES Encryption</li><li class="chip">JWT</li><li class="chip">LDAP</li><li class="chip">Eureka</li><li class="chip">Docker</li><li class="chip">CI/CD</li><li class="chip">SQL / Oracle</li></ul>
           </article>
         </li>
         <li class="tl-item tl-item--past" data-reveal>
@@ -393,46 +393,46 @@
   <header class="section-head" data-reveal>
     <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Work</p>
     <h2 id="projects-title">Selected projects</h2>
-    <p class="section-lead">Enterprise projects are described at a professional level only — no client data, credentials, endpoints or proprietary code is published. AI assistants (Claude.ai, ChatGPT) were used on the projects below, as noted on each card; I review and test everything I ship.</p>
+    <p class="section-lead">Enterprise projects are described at a professional level only — no client data, credentials, endpoints or proprietary code is published. I use AI tools as pair programmers, and I review and test everything I ship.</p>
   </header>
 
     <div class="project-grid">
       
-        <article class="project-card" data-reveal data-reveal-delay="0" aria-labelledby="project-koshanvaya-erp">
+        <article class="project-card" data-reveal data-reveal-delay="0" aria-labelledby="project-manufacturing-erp">
           <div class="project-top">
-            <p class="project-context">Independent client project &mdash; built solo with Claude.ai assistance</p>
-            <h3 id="project-koshanvaya-erp">Koshanvaya &mdash; Manufacturing &amp; Job-Work ERP</h3>
-            <p class="project-purpose">A ledger-first ERP for Indian job-work manufacturers: sales, procurement, job work, stores, quality, production, GST/TDS compliance and the books in one application, so every lot and every rupee is traceable from order to payment.</p>
+            <p class="project-context">Independent product &mdash; built solo &middot; Jun 2026 &ndash; Present</p>
+            <h3 id="project-manufacturing-erp">Manufacturing &amp; Job-Work ERP</h3>
+            <p class="project-purpose">A ledger-first ERP for small Indian manufacturers and job-work units: sales and CRM, purchasing, job work, stores, quality, production, accounts, GST/TDS compliance and payroll in one application, so every lot and every rupee is traceable from order to payment.</p>
           </div>
 
-          <p class="project-role"><span class="project-role-key">Role</span>Sole developer, using Claude.ai as an AI pair-programmer &mdash; I owned requirements, architecture, review, testing and deployment</p>
+          <p class="project-role"><span class="project-role-key">Role</span>Sole developer &mdash; I started it to learn AI-assisted development and software architecture, and I own its requirements, architecture, review, testing and deployment</p>
 
           <div class="project-block">
             <h4>What I built</h4>
-            <ul class="bullets bullets--sm"><li>Built a modular monolith (24 domain modules, verified by Spring Modulith): ~29K lines of Java across 351 classes, ~200 REST endpoints and ~30K lines of React + TypeScript.</li><li>Designed the ledger core: every business document posts stock movements and balanced journal lines in one transaction; ledgers are append-only, periods can be locked, document numbers are gap-free and posting is idempotent.</li><li>Modelled Indian statutory rules as versioned data: GST (CGST/SGST/IGST, reverse charge, exports under LUT), GSTR-1/3B and GSTR-2B reconciliation, TDS, MSME dues and interest, ITC-04 job-work returns.</li><li>Delivered BOM costing and MRP, production orders, approvals, budgets, fixed assets, bank reconciliation, partner portals and an installable stores app.</li><li>Shipped it end to end: 25 Flyway migrations, GitHub Actions CI against Oracle Database Free, a customer-provisioning CLI, and deployment behind nginx with Let&rsquo;s Encrypt HTTPS and systemd.</li></ul>
+            <ul class="bullets bullets--sm"><li>Built a modular monolith (40+ domain modules, boundaries verified by Spring Modulith): ~107K lines of Java, 700+ REST endpoints and ~99K lines of React + TypeScript.</li><li>Designed the ledger core: every business document posts stock movements and balanced journal lines in one transaction; ledgers are append-only, periods can be locked, document numbers are gap-free and posting is idempotent.</li><li>Modelled Indian statutory rules as versioned data: GST (CGST/SGST/IGST, reverse charge, exports under LUT), GSTR-1/3B and GSTR-2B reconciliation, TDS, MSME dues and interest, ITC-04 job-work returns.</li><li>Delivered BOM costing and MRP, production orders, multi-step approvals, budgets, fixed assets, cheques and bank reconciliation, Schedule III statements, year-end closing, payroll and payslips, point of sale, an online store, a TallyPrime link and partner portals.</li><li>Added a React Native (Expo) phone app for employee attendance, leave and payslips.</li><li>Shipped it end to end: 97 Flyway migrations, GitHub Actions CI against Oracle Database Free, a customer-provisioning CLI, and a live deployment behind nginx with Let&rsquo;s Encrypt HTTPS and systemd, with its own backups and a tested restore.</li></ul>
           </div>
 
           <div class="project-block">
             <h4><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3.1 7.9 7.5 9.5 4.4-1.6 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="M9.5 12.2 11.4 14l3.4-3.6"/></svg><span>Security</span></h4>
-            <ul class="chips chips--sec" role="list"><li class="chip">Oracle Virtual Private Database tenant isolation (fails closed)</li><li class="chip">DB triggers enforcing append-only ledgers and period locks</li><li class="chip">PBKDF2-HMAC-SHA256 (600K iterations) password hashing</li><li class="chip">Hashed session tokens</li><li class="chip">Scoped, rate-limited API keys</li><li class="chip">Role-based desks and partner portals</li></ul>
+            <ul class="chips chips--sec" role="list"><li class="chip">Oracle Virtual Private Database tenant isolation (fails closed)</li><li class="chip">DB triggers enforcing append-only ledgers and period locks</li><li class="chip">PBKDF2-HMAC-SHA256 (600K iterations) password hashing</li><li class="chip">Hashed session tokens</li><li class="chip">Scoped, rate-limited API keys and webhooks</li><li class="chip">Role-based desks, partner portals and an audit log</li></ul>
           </div>
 
           <dl class="project-meta">
-            <div class="meta-row"><dt>Platform</dt><dd>Spring Boot 4 &middot; Spring Modulith &middot; React &middot; TypeScript</dd></div>
+            <div class="meta-row"><dt>Platform</dt><dd>Spring Boot 4 &middot; Spring Modulith &middot; React &middot; TypeScript &middot; React Native (Expo)</dd></div>
             <div class="meta-row"><dt>Database</dt><dd>Oracle Database 23ai (Autonomous)</dd></div>
             <div class="meta-row"><dt>App server</dt><dd>nginx &middot; systemd &middot; Oracle Linux</dd></div>
           </dl>
 
           <div class="project-block">
             <h4>Impact</h4>
-            <ul class="bullets bullets--sm bullets--impact"><li>360+ automated tests (API, ledger golden-scenario and module-boundary tests) run in CI.</li><li>Worked export order posts 15 documents end to end, passes all 10 ledger-integrity checks and reports a 22.8% order margin (&#8377;95,250 on &#8377;4.18 lakh of export sales).</li><li>Built in about a month: 81 commits, 351 Java classes, 25 migrations.</li></ul>
+            <ul class="bullets bullets--sm bullets--impact"><li>1,500+ automated tests (1,289 backend API, ledger golden-scenario and module-boundary tests, plus front-end and app tests) run in CI.</li><li>Worked export order posts 15 documents end to end, passes all 10 ledger-integrity checks and reports a 22.8% order margin (&#8377;95,250 on &#8377;4.18 lakh of export sales).</li><li>253 commits and 112 merged pull requests, each checked by CI before merge.</li></ul>
           </div>
 
           <ul class="chips chips--tech" role="list"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">Spring Modulith</li><li class="chip">Oracle 23ai</li><li class="chip">Flyway</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">GitHub Actions</li><li class="chip">nginx</li></ul>
         </article>
         <article class="project-card" data-reveal data-reveal-delay="1" aria-labelledby="project-pfms-bank-integration">
           <div class="project-top">
-            <p class="project-context">IDBI Intech &mdash; two bank clients &middot; developed with ChatGPT (free version) assistance</p>
+            <p class="project-context">IDBI Intech &mdash; two bank clients</p>
             <h3 id="project-pfms-bank-integration">PFMS Bank Integration Services &mdash; CSB Bank &amp; Equitas Bank</h3>
             <p class="project-purpose">A suite of Spring Boot batch and integration services that connect the Public Financial Management System (PFMS/CPSMS) to two banks &mdash; payment requests and responses, account validation, balances, statements and reconciliation reports.</p>
           </div>
@@ -462,7 +462,39 @@
 
           <ul class="chips chips--tech" role="list"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">WebClient</li><li class="chip">Oracle</li><li class="chip">XML / XSD</li><li class="chip">SFTP (JSch)</li><li class="chip">Cron scheduling</li><li class="chip">Logback</li></ul>
         </article>
-        <article class="project-card" data-reveal data-reveal-delay="2" aria-labelledby="project-expenzing-mobile">
+        <article class="project-card" data-reveal data-reveal-delay="2" aria-labelledby="project-gem-gpa">
+          <div class="project-top">
+            <p class="project-context">IDBI Intech &middot; Sep 2026 &ndash; Oct 2026</p>
+            <h3 id="project-gem-gpa">GeM Pool Account (GPA) Integration Service &mdash; IDBI Bank</h3>
+            <p class="project-purpose">A bank-hosted REST microservice implementing IDBI Bank&rsquo;s side of the Government e-Marketplace (GeM) Pool Account integration: authentication, account validation, balance enquiry, DDO mapping, challan generation and cancellation, fund block and unblock, payment instructions and payment status.</p>
+          </div>
+
+          <p class="project-role"><span class="project-role-key">Role</span>Senior Executive &mdash; developer of the service</p>
+
+          <div class="project-block">
+            <h4>What I built</h4>
+            <ul class="bullets bullets--sm"><li>Rewrote the bank&rsquo;s legacy servlet application on Spring Boot 2.7 and Java 8, porting its business rules and error catalogue.</li><li>Integrated directly with the core-banking Oracle schema through NamedParameterJdbcTemplate with externalised SQL (no ORM).</li><li>Built 10 REST APIs behind one request shape: a Request-Id header, a JWT bearer token and an encrypted envelope.</li><li>Added global exception handling, Swagger/OpenAPI, Actuator health checks, an H2 (Oracle mode) test profile and Postman test suites.</li></ul>
+          </div>
+
+          <div class="project-block">
+            <h4><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4.5 6v5.5c0 4.4 3.1 7.9 7.5 9.5 4.4-1.6 7.5-5.1 7.5-9.5V6L12 3Z"/><path d="M9.5 12.2 11.4 14l3.4-3.6"/></svg><span>Security</span></h4>
+            <ul class="chips chips--sec" role="list"><li class="chip">HS256 JWT sessions</li><li class="chip">Hybrid RSA-OAEP + AES-256-CBC payload envelope</li><li class="chip">Request-Id checks on every call</li></ul>
+          </div>
+
+          <dl class="project-meta">
+            <div class="meta-row"><dt>Platform</dt><dd>Java 8 &middot; Spring Boot 2.7 &middot; Spring MVC &middot; JDBC</dd></div>
+            <div class="meta-row"><dt>Database</dt><dd>Oracle &middot; H2 (tests)</dd></div>
+            
+          </dl>
+
+          <div class="project-block">
+            <h4>Impact</h4>
+            <ul class="bullets bullets--sm bullets--impact"><li>Legacy servlet application modernised onto Spring Boot with the same business behaviour and error codes.</li><li>Requirements traceability documented from the specification to the code.</li></ul>
+          </div>
+
+          <ul class="chips chips--tech" role="list"><li class="chip">Java 8</li><li class="chip">Spring Boot</li><li class="chip">NamedParameterJdbcTemplate</li><li class="chip">Oracle</li><li class="chip">JWT</li><li class="chip">RSA / AES</li><li class="chip">Swagger</li><li class="chip">Postman</li></ul>
+        </article>
+        <article class="project-card" data-reveal data-reveal-delay="3" aria-labelledby="project-expenzing-mobile">
           <div class="project-top">
             <p class="project-context">Nexstep Infotech Pvt Ltd (Expenzing)</p>
             <h3 id="project-expenzing-mobile">Expenzing P2P &amp; TEM Mobile Applications</h3>
@@ -494,9 +526,9 @@
 
           <ul class="chips chips--tech" role="list"><li class="chip">Java</li><li class="chip">React Native</li><li class="chip">Node.js</li><li class="chip">JBoss</li><li class="chip">WildFly</li><li class="chip">MySQL</li><li class="chip">Oracle</li><li class="chip">OCR</li><li class="chip">Google Maps services</li></ul>
         </article>
-        <article class="project-card" data-reveal data-reveal-delay="3" aria-labelledby="project-arthasetu">
+        <article class="project-card" data-reveal data-reveal-delay="4" aria-labelledby="project-arthasetu">
           <div class="project-top">
-            <p class="project-context">Personal design prototype &middot; built with Claude.ai assistance &mdash; <a href="https://arthasetu-ui.pages.dev/applications" rel="noopener">arthasetu-ui.pages.dev</a></p>
+            <p class="project-context">Personal design prototype &mdash; <a href="https://arthasetu-ui.pages.dev/applications" rel="noopener">arthasetu-ui.pages.dev</a></p>
             <h3 id="project-arthasetu">Arthasetu &mdash; Government Finance Console</h3>
             <p class="project-purpose">A console concept that brings PFMS, the Receipts &amp; Payments Portal (RPP), TNPFTS and IFMS Rajasthan into one application launcher. All figures on screen are illustrative fixture data.</p>
           </div>
@@ -526,9 +558,9 @@
 
           <ul class="chips chips--tech" role="list"><li class="chip">React</li><li class="chip">JavaScript</li><li class="chip">Cloudflare Pages</li></ul>
         </article>
-        <article class="project-card" data-reveal data-reveal-delay="4" aria-labelledby="project-blacktech">
+        <article class="project-card" data-reveal data-reveal-delay="5" aria-labelledby="project-blacktech">
           <div class="project-top">
-            <p class="project-context">Independent project &middot; built with Claude.ai assistance &mdash; <a href="https://blacktechsecuresolutions.in" rel="noopener">blacktechsecuresolutions.in</a></p>
+            <p class="project-context">Independent project &mdash; <a href="https://blacktechsecuresolutions.in" rel="noopener">blacktechsecuresolutions.in</a></p>
             <h3 id="project-blacktech">Black Tech Secure Solutions &mdash; Company Website</h3>
             <p class="project-purpose">The website for a security-first software engineering practice offering web, mobile, enterprise/API, cloud and AI services.</p>
           </div>
@@ -638,6 +670,22 @@
             <li>
               <p class="cred-name">Master Microservices with Spring Boot, Docker, Kubernetes</p>
               <p class="cred-foot"><span>Udemy</span><time>Jun 2024</time></p>
+            </li>
+            <li>
+              <p class="cred-name">Spring Security 6 Zero to Master along with JWT, OAuth2</p>
+              <p class="cred-foot"><span>Udemy</span><time>Mar 2024</time></p>
+            </li>
+            <li>
+              <p class="cred-name">SQL (Advanced)</p>
+              <p class="cred-foot"><span>HackerRank</span><time>Mar 2024</time></p>
+            </li>
+            <li>
+              <p class="cred-name">Java (Basic)</p>
+              <p class="cred-foot"><span>HackerRank</span><time>Mar 2024</time></p>
+            </li>
+            <li>
+              <p class="cred-name">MongoDB Java Developer Path</p>
+              <p class="cred-foot"><span>MongoDB</span><time>Feb 2024</time></p>
             </li>
             <li>
               <p class="cred-name">Complete React Developer in 2023 (Redux, Hooks, GraphQL)</p>

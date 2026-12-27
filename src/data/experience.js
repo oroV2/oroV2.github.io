@@ -12,6 +12,8 @@ export const experience = [
     summary:
       'Designing and developing secure, scalable backend services on Java and Spring Boot microservices for client projects.',
     highlights: [
+      'Developed PFMS (CPSMS) bank-integration services for two bank clients: CSB Bank through API integration (OAuth2, WebClient, encrypted payloads) and Equitas Bank through database linkage (Oracle), covering payment request/response, account validation, balances, statements, DSC verification and scheduled file processing.',
+      'Rebuilt IDBI Bank&rsquo;s legacy GeM Pool Account (GPA) servlet application as a Java 8 / Spring Boot 2.7 REST microservice with 10 APIs for the Government e-Marketplace, JWT authentication and hybrid RSA + AES payload encryption over the bank&rsquo;s core-banking Oracle schema.',
       'Designed and developed secure, scalable backend services using Java and Spring Boot microservices, improving application performance by 70% through microservices architecture.',
       'Led the migration of legacy systems to Spring Boot, improving code efficiency by 30% and reducing maintenance overhead.',
       'Designed and implemented end-to-end AES encryption (PKCS7 padding) to secure data exchange across Gateway Server, Eureka Server, and multiple microservices.',
@@ -26,6 +28,7 @@ export const experience = [
     tech: [
       'Spring Boot',
       'Spring Cloud Gateway',
+      'Spring WebFlux',
       'React.js',
       'AES Encryption',
       'JWT',
