@@ -67,7 +67,7 @@ export function renderPage({
       '@type': 'PostalAddress',
       addressLocality: 'Thane',
       addressRegion: 'Maharashtra',
-      postalCode: '400607',
+      postalCode: '400604',
       addressCountry: 'IN'
     },
     worksFor: { '@type': 'Organization', name: profile.currentCompany },
